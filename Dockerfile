@@ -2,14 +2,14 @@
 FROM python:3.8-slim-buster
 
 # metadata in the form of key=value about the maintainer of the image
-LABEL Maintainer_Name="Ahmed Ayman" Maintainer_Email="a.ayman6000@gmail.com" 
+LABEL Maintainer_Name="Gbadebo Samuel" Maintainer_Email="samueltomisin31@gmail.com" 
 
 # the work directory inside the container
 WORKDIR /
 
 # set enviournment variables 
-ENV FLASK_APP app.py
-ENV FLASK_ENV development
+ENV FLASK_APP=app.py
+ENV FLASK_ENV=development
 
 # copy the requirements file inside the container
 COPY ./requirements.txt /requirements.txt
@@ -24,4 +24,4 @@ WORKDIR /app
 COPY . .
 
 # the command to run once we run the container 
-CMD python3 app.py
+CMD ["python", "app.py"]
